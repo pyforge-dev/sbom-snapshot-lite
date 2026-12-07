@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="126" viewBox="0 0 812 126" role="img" aria-label="sbom-snapshot-lite — self-test">
+  <title>sbom-snapshot-lite — self-test</title>
+  <defs>
+    <style><![CDATA[
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; }
+      .prompt { fill: #3dd68c; }
+      .cmd { fill: #f8f8f2; }
+      .out { fill: #d6d6d6; }
+      .exit { fill: #8be9fd; }
+      .title { fill: #a0a0a0; font-size: 11px; }
+    ]]></style>
+  </defs>
+  <rect width="100%" height="100%" rx="8" fill="#1e1e1e"/>
+  <circle cx="16" cy="12" r="5" fill="#ff5f56"/>
+  <circle cx="34" cy="12" r="5" fill="#ffbd2e"/>
+  <circle cx="52" cy="12" r="5" fill="#27c93f"/>
+  <text x="70" y="16" class="title">sbom-snapshot-lite — self-test</text>
+  <text x="16" y="46" class="prompt">$ </text><text x="31.6" y="46" class="cmd">python3 sbom_snapshot_lite.py --self-test</text>
+<text x="16" y="66" class="out">sbom-snapshot-lite self-test: 6 checks passed (CycloneDX 1.5, purl, licenses, normalize, live colle…</text>
+<text x="16" y="86" class="exit">[exit 0]</text>
+</svg>

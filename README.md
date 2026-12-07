@@ -4,12 +4,25 @@
 
 sbom-snapshot-lite lists the Python packages that are actually installed in the current environment and writes a CycloneDX 1.5 JSON SBOM, offline, with Package URLs and license metadata when the package declares it. It does not call PyPI or any other network service, and it does not install anything into the environment it is describing. One file, Python 3.8+ standard library only, MIT.
 
-Need npm packages from a `node_modules` folder, dpkg/rpm system packages, SPDX 2.3 output, or a diff between two snapshots? That is the full [SBOM Snapshot](https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) (one-time payment, yours to keep, no subscription). A table later in this README lists what lite does and what the paid tool adds. Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) ($99, one payment).
+Need npm packages from a `node_modules` folder, dpkg/rpm system packages, SPDX 2.3 output, or a diff between two snapshots? That is the full [SBOM Snapshot](https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) (one-time payment, yours to keep, no subscription). A table later in this README lists what lite does and what the paid tool adds. Or get all 51 current PyForge tools and future ones with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) ($99, one payment).
 
 - Optional `pip install`, or just download the one file. No dependencies, no network access.
 - Uses `importlib.metadata` (the standard library), so the tool does not have to be installed into the environment it scans.
 - Package names in the SBOM are normalized the way PyPI / Package-URL expect (`Ruamel.Yaml` becomes `ruamel-yaml`).
 - After `pip install`, use `sbom-snapshot-lite` in place of `python3 sbom_snapshot_lite.py`.
+
+## Demo
+
+![Real terminal output of sbom-snapshot-lite — self-test, recorded 7 Dec 2026 (Europe/Rome), exit code 0.](docs/demo-output.svg)
+
+Recorded 7 Dec 2026 (Europe/Rome) on this box; real command and output, no simulated results.
+
+```console
+$ python3 sbom_snapshot_lite.py --self-test
+sbom-snapshot-lite self-test: 6 checks passed (CycloneDX 1.5, purl, licenses, normalize, live collector).
+```
+
+Exit code `0`.
 
 ## Install
 
@@ -115,7 +128,7 @@ Without `-o`, JSON is printed to stdout. A live scan sets `metadata.timestamp` a
 | `0` | SBOM written, or `--self-test` passed |
 | `2` | The file could not be written, or `--self-test` failed |
 
-## sbom-snapshot-lite vs SBOM Snapshot
+## Lite vs Pro
 
 sbom-snapshot-lite inventories the current Python environment and writes CycloneDX 1.5 JSON. That's it.
 
@@ -135,7 +148,7 @@ The full [SBOM Snapshot](https://py-forge.com/products/sbom-snapshot-installed-e
 
 Neither version phones home, or claims to match CVEs by itself (that would be a later step on top of the inventory).
 
-Or get every PyForge tool, current and future, with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) ($99, one payment).
+Or get all 51 current PyForge tools and future ones with the [All-Access Pass](https://py-forge.com/pass?utm_source=github&utm_medium=readme&utm_campaign=sbom-snapshot-lite) ($99, one payment).
 
 ## Limits
 
