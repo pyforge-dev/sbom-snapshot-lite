@@ -40,7 +40,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://py-forge.com/products/sbom-snapshot-installed-environment?utm_source=pypi&utm_medium=project_page&utm_campaign=sbom-snapshot-lite"
-Repository = "https://github.com/alessio1999xx-debug/sbom-snapshot-lite"
+Repository = "https://github.com/pyforge-dev/sbom-snapshot-lite"
 
 [project.scripts]
 sbom-snapshot-lite = "sbom_snapshot_lite:main"
